@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>New Leave Request</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #2196F3; color: white; padding: 20px; text-align: center; }
+        .content { background: #f9f9f9; padding: 30px; }
+        .leave-details { background: white; padding: 20px; border-left: 4px solid #2196F3; margin: 20px 0; }
+        .button { display: inline-block; background: #2196F3; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; margin-top: 20px; }
+        .footer { text-align: center; color: #666; padding: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>New Leave Request</h1>
+        </div>
+        
+        <div class="content">
+            <h2>Leave Request from {{employeeName}}</h2>
+            
+            <p>A new leave request has been submitted and requires your approval:</p>
+            
+            <div class="leave-details">
+                <strong>Employee:</strong> {{employeeName}}<br>
+                <strong>Leave Type:</strong> {{leaveType}}<br>
+                <strong>Start Date:</strong> {{startDate}}<br>
+                <strong>End Date:</strong> {{endDate}}<br>
+                <strong>Reason:</strong> {{reason}}
+            </div>
+            
+            <p>Please review and take action on this request.</p>
+            
+            <a href="{{dashboardUrl}}/leaves" class="button">Review Request</a>
+            
+            <p>Best regards,<br>Leave Management System</p>
+        </div>
+        
+        <div class="footer">
+            <p>This is an automated email. Please do not reply to this message.</p>
+        </div>
+    </div>
+</body>
+</html>
